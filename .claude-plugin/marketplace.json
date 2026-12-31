@@ -1,0 +1,14 @@
+{
+  "name": "llcformation",
+  "owner": {
+    "name": "LLCformation.cc",
+    "email": "hello@llcformation.cc"
+  },
+  "plugins": [
+    {
+      "name": "llcformation",
+      "source": "./",
+      "description": "What a US LLC costs in every state and with every formation service: the first year, each year after and five years. Also registered agents, US mailboxes, filing times, name checks and Form 5472 for owners abroad. State fees are read on official pages. Read-only, no account or key."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "llcformation",
+  "displayName": "LLCformation.cc",
+  "version": "1.0.0",
+  "description": "What a US LLC costs in every state and with every formation service: the first year, each year after and five years. Also registered agents, US mailboxes, filing times, name checks and Form 5472 for owners abroad. State fees are read on official pages. Read-only, no account or key.",
+  "author": {
+    "name": "LLCformation.cc",
+    "email": "hello@llcformation.cc"
+  },
+  "homepage": "https://llcformation.cc",
+  "repository": "https://github.com/founden-bot/llcformation-plugin",
+  "license": "MIT",
+  "keywords": [
+    "llc",
+    "us-llc",
+    "llc-formation",
+    "llc-cost",
+    "state-filing-fees",
+    "registered-agent",
+    "form-5472",
+    "ein",
+    "non-us-founders",
+    "c-corp",
+    "s-corp",
+    "virtual-mailbox",
+    "startup",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
