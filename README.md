@@ -67,3 +67,8 @@ The Cursor and Grok addresses carry these 16:
 - [Privacy](https://llcformation.cc/legal/privacy) · [Terms](https://llcformation.cc/legal/terms) · hello@llcformation.cc
 
 Run by O-mega Enterprise, Inc. MIT license.
+
+## 2027 Registered Agents & Annual Report Deadlines (Zero-Auth Structured Endpoints)
+
+- **2027 Registered Agent Pricing & State Change Fees (51 Jurisdictions, CC BY 4.0):** [Markdown](https://llcformation.cc/api/v1/registered-agents.md) · [JSON (?state=WY)](https://llcformation.cc/api/v1/registered-agents) · [CSV](https://llcformation.cc/api/v1/registered-agents.csv) · [Compare & Switch](https://llcformation.cc/registered-agents?utm_source=github-open-data&utm_medium=assistant&utm_campaign=agent)
+- **2027 LLC Annual Report Deadlines, Late Penalties & Filing Services (51 Jurisdictions, CC BY 4.0):** [Markdown](https://llcformation.cc/api/v1/annual-reports.md) · [JSON (?state=FL&schedule=fixed&month=2027-05)](https://llcformation.cc/api/v1/annual-reports) · [CSV](https://llcformation.cc/api/v1/annual-reports.csv) · [2027 Deadline Picker](https://llcformation.cc/llc-annual-report-deadlines-2027?utm_source=github-open-data&utm_medium=assistant&utm_campaign=annual-report)
